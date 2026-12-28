@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 258｜Creamy Dreamscape: reinterprets the subject of a photo as a tiny soft sculpture somewhere between whipped cream, soft clay and melting paint — softened outlines, simplified rounded forms, exaggerated proportions and a slightly melting, surreal shape that keeps the key identifying features, with a buttery, soft matte, handmade tactile surface, set small and centred or slightly offset in a minimal cream-coloured geometric space of soft planes, gentle shadow and a slight float, in bright soft colours of cream, peach, misty blue, mint, soft yellow, coral and lilac from the photo, plus a short line of refined modern type. Not a realistic food, toy or product render. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-258 or asks for creamy, soft-sculpture or tactile dreamy minimal art from a photo.",
-  "short_description": "奶油梦境：把照片主体收成极小的柔软奶油雕塑，浮在奶油色的几何空场里",
+  "short_description": "半融奶油团·负空间构图·香皂礼盒：把照片主体收成极小的柔软奶油雕塑，浮在奶油色的几何空场里",
   "zh-CN": {
-    "name": "奶油梦境",
+    "name": "半融奶油团·负空间构图·香皂礼盒",
+    "old_name": "奶油梦境",
+    "open": "手指按下去，大概会陷出一个浅坑。石头和蛋糕架一进下半幅，就都化成了一团哑光奶油。",
+    "points": [
+      {
+        "title": "气球绳从地里长出来",
+        "text": "原图里的细线，变成了地面拉出来的奶柱，奶油丝正从坡面往上拔，托起那束粉黄笑脸气球。底端收得紧，上头的圆球和旁边的奶珠才显得轻巧，不会散开。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "从深石堆里借一抹蓝",
+        "text": "满屏的鹅卵石收成了一小堆软团，边缘圆软，表面是哑光的。把深青石块兑进奶白，调出雾蓝涂在石堆和字上，这抹冷色就把白石头衬了出来，还把石堆和字牵成了一体。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "别让物体端端正正地摆在台面上，得写它的底部微微融化，像是从奶色坡面里长出来的。再补上哑光厚涂和细微的凹凸，避开塑料光泽就行。画老式闹钟也能用：金属壳化成奶黄软蜡，底座融进坡面里。",
+    "trick_prompt": "极简奶白起伏空间与大面积负空间；主体柔化为哑光软雕塑，底部微融并从地面自然长出，表面带厚涂凹凸；取原图亮色兑奶调浅，柔光无塑料感。",
+    "when": "拍小物件，或者满屏重复的静物时用：一筐水果、一束气球、一堆石头。",
     "tagline": "把照片主体重新捏成一件极小的柔软奶油雕塑，浮在奶油色的空旷空间里。",
     "look": "主体保留最核心的识别特征，但轮廓变软、结构简化、比例可以夸张，形态圆润、略带融化感，像介于奶油雕塑、软陶和融化颜料之间的梦境物体，从奶油色空间里自然长出来。表面是柔软、哑光、像打发颜料一样的厚涂质感，有轻微堆叠和凹凸，但不是真实食品，也不是塑料玩具。背景是极简的奶油色几何平面和大量留白，主体很小，居中或轻微偏移，下方一点柔和阴影和浮起感。颜色从照片取最明亮的几种，改成奶油白、蜜桃粉、雾蓝、薄荷绿、柔黄、珊瑚橙、淡紫。配一行细腻克制的现代字体短句。",
     "traits": ["奶油梦境", "柔软雕塑", "极小主体", "奶油色空间", "触觉幻想", "柔和粉彩"],
