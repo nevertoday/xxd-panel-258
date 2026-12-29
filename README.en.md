@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 258｜Creamy Dreamscape
+# XXD Panel 258｜Half-Melted Cream · Negative-Space Layout · Soap Gift Box
 
 **Remoulds the subject of your photo as a tiny soft cream sculpture floating in an open, cream-coloured space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Press it with a fingertip and it'll probably leave a shallow dent. As the stones and cake stand enter the lower half of the image, they melt into a matte cream mound.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Balloon strings grow from the ground"><br><strong>Balloon strings grow from the ground</strong><br>In the balloon image, the fine lines in the original photo become creamy strands pulled up from the slope, lifting a bunch of pink-and-yellow balloons with smiling faces. The tight base makes the round balloons and the little cream beads beside them look light and keeps the cluster together.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Borrow a touch of blue from the dark stone pile"><br><strong>Borrow a touch of blue from the dark stone pile</strong><br>In the stone image, the frame-filling pebbles gather into a small, soft mound with rounded edges and a matte surface. The deep teal of the stones, mixed into milky white, becomes a misty blue on the stone pile and the lettering. That cool shade sets off the white stones and ties the mound to the lettering.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't set the objects squarely on a tabletop. Describe their bottoms as slightly melted, as if they've grown out of a milky slope. Add a matte, thickly painted surface with fine bumps and dips, and avoid a plastic sheen. This also works for an old-fashioned alarm clock: its metal casing can melt into soft butter-yellow wax, with the base melting into the slope.
+
+Copy this line:
+
+> Minimal undulating milky-white space with expansive negative-space composition; the subject rendered as a matte soft sculpture, its base slightly melted and growing naturally out of the ground, with a thickly painted, uneven surface; take the bright colours from the original photo and soften them with milky tones, with soft light and no plastic sheen.
+
+**When to use it:** Use it for small objects or repeated still-life subjects filling the frame: a basket of fruit, a bunch of balloons, or a pile of stones.
+
+**Formerly:** Creamy Dreamscape<br>**Keywords:** Creamy dreamscape · Soft sculpture · Tiny subject · Cream-coloured space · Tactile fantasy · Soft pastels
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 258 prompt.
 
-- **What it looks like:** The subject keeps its key identifying features, but its outline softens, its structure simplifies and its proportions may be exaggerated, becoming a rounded, slightly melting dream object somewhere between a cream sculpture, soft clay and melting paint, as if it grew out of the cream-coloured space. The surface is soft, matte and thick like whipped paint, with gentle piling and small bumps, yet it is neither real food nor a plastic toy. The background is a minimal set of cream geometric planes with plenty of empty space; the subject is very small, centred or slightly offset, with a soft shadow and a slight float beneath it. The brightest colours in the photo become cream, peach, misty blue, mint, soft yellow, coral and lilac. A short line of refined, restrained modern type goes with it.
-- **Keywords:** Creamy dreamscape · Soft sculpture · Tiny subject · Cream-coloured space · Tactile fantasy · Soft pastels
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

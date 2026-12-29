@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 258｜Creamy Dreamscape: reinterprets the subject of a photo as a tiny soft sculpture somewhere between whipped cream, soft clay and melting paint — softened outlines, simplified rounded forms, exaggerated proportions and a slightly melting, surreal shape that keeps the key identifying features, with a buttery, soft matte, handmade tactile surface, set small and centred or slightly offset in a minimal cream-coloured geometric space of soft planes, gentle shadow and a slight float, in bright soft colours of cream, peach, misty blue, mint, soft yellow, coral and lilac from the photo, plus a short line of refined modern type. Not a realistic food, toy or product render. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-258 or asks for creamy, soft-sculpture or tactile dreamy minimal art from a photo.",
+  "skill_description": "XXD Panel 258｜Half-Melted Cream · Negative-Space Layout · Soap Gift Box: reinterprets the subject of a photo as a tiny soft sculpture somewhere between whipped cream, soft clay and melting paint — softened outlines, simplified rounded forms, exaggerated proportions and a slightly melting, surreal shape that keeps the key identifying features, with a buttery, soft matte, handmade tactile surface, set small and centred or slightly offset in a minimal cream-coloured geometric space of soft planes, gentle shadow and a slight float, in bright soft colours of cream, peach, misty blue, mint, soft yellow, coral and lilac from the photo, plus a short line of refined modern type. Not a realistic food, toy or product render. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-258 or asks for creamy, soft-sculpture or tactile dreamy minimal art from a photo.",
   "short_description": "半融奶油团·负空间构图·香皂礼盒：把照片主体收成极小的柔软奶油雕塑，浮在奶油色的几何空场里",
   "zh-CN": {
     "name": "半融奶油团·负空间构图·香皂礼盒",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Creamy Dreamscape",
+    "name": "Half-Melted Cream · Negative-Space Layout · Soap Gift Box",
+    "old_name": "Creamy Dreamscape",
+    "open": "Press it with a fingertip and it'll probably leave a shallow dent. As the stones and cake stand enter the lower half of the image, they melt into a matte cream mound.",
+    "points": [
+      {
+        "title": "Balloon strings grow from the ground",
+        "text": "In the balloon image, the fine lines in the original photo become creamy strands pulled up from the slope, lifting a bunch of pink-and-yellow balloons with smiling faces. The tight base makes the round balloons and the little cream beads beside them look light and keeps the cluster together.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "Borrow a touch of blue from the dark stone pile",
+        "text": "In the stone image, the frame-filling pebbles gather into a small, soft mound with rounded edges and a matte surface. The deep teal of the stones, mixed into milky white, becomes a misty blue on the stone pile and the lettering. That cool shade sets off the white stones and ties the mound to the lettering.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Don't set the objects squarely on a tabletop. Describe their bottoms as slightly melted, as if they've grown out of a milky slope. Add a matte, thickly painted surface with fine bumps and dips, and avoid a plastic sheen. This also works for an old-fashioned alarm clock: its metal casing can melt into soft butter-yellow wax, with the base melting into the slope.",
+    "trick_prompt": "Minimal undulating milky-white space with expansive negative-space composition; the subject rendered as a matte soft sculpture, its base slightly melted and growing naturally out of the ground, with a thickly painted, uneven surface; take the bright colours from the original photo and soften them with milky tones, with soft light and no plastic sheen.",
+    "when": "Use it for small objects or repeated still-life subjects filling the frame: a basket of fruit, a bunch of balloons, or a pile of stones.",
     "tagline": "Remoulds the subject of your photo as a tiny soft cream sculpture floating in an open, cream-coloured space.",
     "look": "The subject keeps its key identifying features, but its outline softens, its structure simplifies and its proportions may be exaggerated, becoming a rounded, slightly melting dream object somewhere between a cream sculpture, soft clay and melting paint, as if it grew out of the cream-coloured space. The surface is soft, matte and thick like whipped paint, with gentle piling and small bumps, yet it is neither real food nor a plastic toy. The background is a minimal set of cream geometric planes with plenty of empty space; the subject is very small, centred or slightly offset, with a soft shadow and a slight float beneath it. The brightest colours in the photo become cream, peach, misty blue, mint, soft yellow, coral and lilac. A short line of refined, restrained modern type goes with it.",
     "traits": ["Creamy dreamscape", "Soft sculpture", "Tiny subject", "Cream-coloured space", "Tactile fantasy", "Soft pastels"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "クリームの夢景",
-    "tagline": "写真の主役を、クリームのようにやわらかい小さな彫刻にこね直し、クリーム色の広い空間に浮かべます。",
+    "name": "半溶けクリームの塊・余白を活かす構図・石けんギフトの箱",
+    "old_name": "クリームの夢景",
+    "open": "指で押したら、浅いくぼみができそうです。石やケーキスタンドが画面の下半分に入ると、どちらもつや消しのクリームの塊に変わります。",
+    "points": [
+      {
+        "title": "風船のひもが地面から伸びる",
+        "text": "風船の絵では、元の写真の細い線が、地面から伸びるミルク色の柱に変わっています。クリームの細い柱が斜面から上へ伸び、ピンクと黄色の笑顔の風船を支えています。根元をきゅっと細くすると、上の丸い風船とそばのクリームの粒が軽やかに見え、まとまりが出ます。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "濃い石から青をひとさじ",
+        "text": "石の絵では、画面いっぱいの丸石が、小さなやわらかい塊にまとまっています。縁は丸くやわらかく、表面はつや消しです。石の濃い青をミルク色に混ぜて、霧がかった青にし、石の山と文字に塗っています。この冷たい色が白い石を引き立て、石の山と文字をひとつに結びつけています。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "物を台の上にきちんと置かず、底が少し溶けて、ミルク色の斜面から生えているように描きます。つや消しの厚塗りと細かな凹凸を足して、プラスチックの光沢を避けます。古い目覚まし時計にも使えます。金属のケースをクリーム色のやわらかいろうに変え、台座を斜面になじませます。",
+    "trick_prompt": "ミルク色の起伏があるミニマルな空間と、大きな余白。主役はつや消しのやわらかな彫刻のようにし、底を少し溶かして地面から自然に生えている形にする。表面には厚塗りの凹凸。元の写真の明るい色にミルク色を混ぜて淡く調整し、プラスチックの光沢がない柔らかな光。",
+    "when": "小物や、同じ静物が画面いっぱいに並ぶ写真に使えます。果物のかご、風船の束、石の山などです。",
+    "tagline": "写真の主役を極小のやわらかなクリーム彫刻に形づくり、クリーム色の広々とした空間に浮かべます。",
     "look": "主役はいちばん大切な特徴を残しつつ、輪郭がやわらかくなり、構造は簡略化され、比率は誇張されることもあります。丸く、少し溶けかけたような形になり、クリームの彫刻、やわらかな粘土、溶けた絵の具のあいだにある夢の中のもののように、クリーム色の空間から自然に生えてきたように見えます。表面はやわらかくマットで、泡立てた絵の具のような厚塗りの質感があり、ゆるやかな盛り上がりや小さな凹凸がありますが、本物の食べ物でもプラスチックのおもちゃでもありません。背景はミニマルなクリーム色の幾何学の面と広い余白で、主役はとても小さく、中央かわずかにずらして置かれ、下にやわらかな影と少し浮いた感じがあります。写真のいちばん明るい色を、生成り、ピーチ、霧のような青、ミント、やわらかな黄色、コーラル、薄紫に変えます。繊細で控えめなモダン書体の短い一行を添えます。",
-    "traits": ["クリームの夢景", "やわらかな彫刻", "ごく小さな主役", "クリーム色の空間", "触感のファンタジー", "やわらかなパステル"],
+    "traits": ["クリーム色の夢", "やわらかな彫刻", "極小の主役", "クリーム色の空間", "触れてみたくなる幻想", "やさしいパステルカラー"],
     "good": [
       "シンプルでわかりやすい輪郭の主役一つ：子犬、小さな家、一本の木、靴",
       "やわらかくするのが似合う丸いもの：雲、アザラシ、ティーカップ、桃",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "크림 꿈결",
-    "tagline": "사진 속 주인공을 크림처럼 말랑한 아주 작은 조각으로 다시 빚어, 크림색의 빈 공간에 띄웁니다.",
+    "name": "반쯤 녹은 크림 · 네거티브 스페이스 구도 · 비누 선물 상자",
+    "old_name": "크림 꿈결",
+    "open": "손가락으로 누르면 얕게 움푹 들어갈 것 같아요. 돌과 케이크 스탠드가 그림 아래쪽에 들어오자, 모두 무광 크림 덩이처럼 변해요.",
+    "points": [
+      {
+        "title": "풍선 끈이 땅에서 자라나요",
+        "text": "풍선 그림에서는 원본 사진의 가는 선이 땅에서 뻗어 나온 크림 기둥으로 바뀌었어요. 크림 가닥이 비탈면에서 위로 자라나 분홍색과 노란색 웃는 얼굴 풍선 다발을 받쳐요. 아래쪽이 좁게 모이니 위쪽의 둥근 풍선과 곁의 크림 방울이 가벼워 보이면서도 흩어지지 않아요.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "짙은 돌무더기에서 빌려 온 푸른빛",
+        "text": "돌 그림에서는 온 화면을 채우던 조약돌이 작고 말랑한 덩이로 모였어요. 가장자리는 둥글고 부드러우며 표면은 무광이에요. 돌의 짙은 청록색을 크림색에 섞어 안개 낀 듯한 푸른색을 만들고, 돌무더기와 글자에 칠했어요. 이 차가운 색이 흰 돌을 돋보이게 하고 돌무더기와 글자를 하나로 이어 줘요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "물체를 탁자 위에 반듯하게 놓지 말고, 밑부분이 살짝 녹아 크림빛 비탈면에서 자라난 듯 써 보세요. 무광의 두꺼운 채색과 미세한 요철을 더하고 플라스틱 광택은 피하면 돼요. 오래된 알람시계를 그릴 때도 쓸 수 있어요. 금속 껍데기는 크림색의 부드러운 밀랍처럼 녹이고 받침은 비탈면에 녹아들게 해요.",
+    "trick_prompt": "미니멀한 우윳빛 기복 공간과 넓은 네거티브 스페이스; 주인공을 무광의 부드러운 조형물로 표현하고, 밑부분은 살짝 녹아 바닥에서 자연스럽게 자라나게 하며 표면에는 두꺼운 채색의 요철을 더하기; 원본 사진의 밝은 색에 크림색을 섞어 연하게 조정하고, 플라스틱 느낌 없는 부드러운 빛.",
+    "when": "작은 물건이나 화면을 가득 채우는 반복 정물을 찍을 때 써 보세요. 과일 한 바구니, 풍선 한 다발, 돌무더기에 잘 맞아요.",
+    "tagline": "사진 속 대상을 아주 작고 부드러운 크림 조형물로 다시 빚어, 크림색의 탁 트인 공간에 띄워요.",
     "look": "주인공은 가장 중요한 특징은 남기되 윤곽이 부드러워지고 구조가 단순해지며 비례는 과장될 수 있습니다. 둥글고 조금 녹아내리는 듯한 형태로, 크림 조각과 말랑한 점토, 녹은 물감 사이에 있는 꿈속의 물체처럼 크림색 공간에서 저절로 자라난 듯 보입니다. 표면은 부드럽고 무광이며 휘핑한 물감처럼 두툼한 질감에 살짝 쌓이고 오돌토돌한 결이 있지만, 진짜 음식도 플라스틱 장난감도 아닙니다. 배경은 크림색 기하학 면 몇 개와 넓은 여백뿐이며, 주인공은 아주 작게 가운데나 살짝 비켜 놓이고 아래에 부드러운 그림자와 살짝 떠 있는 느낌이 있습니다. 사진에서 가장 밝은 색을 크림색, 복숭아색, 안개 낀 파랑, 민트, 연노랑, 코랄, 연보라로 바꿉니다. 섬세하고 절제된 현대 서체로 짧은 한 줄을 곁들입니다.",
-    "traits": ["크림 꿈결", "말랑한 조각", "아주 작은 주인공", "크림색 공간", "촉감의 판타지", "부드러운 파스텔"],
+    "traits": ["크림빛 꿈", "부드러운 조형물", "아주 작은 대상", "크림색 공간", "촉각적 환상", "은은한 파스텔"],
     "good": [
       "윤곽이 단순하고 알아보기 쉬운 주인공 하나: 강아지, 작은 집, 나무, 신발",
       "말랑하게 바꾸기 좋은 둥근 것: 구름, 물범, 찻잔, 복숭아",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "حلم الكريمة",
-    "tagline": "يعيد تشكيل عنصر صورتك منحوتةً صغيرة جداً ناعمة كالكريمة، تطفو في فضاء مفتوح بلون الكريم.",
+    "name": "كتلة كريمة نصف ذائبة · تكوين بالمساحة السلبية · علبة صابون هدية",
+    "old_name": "حلم الكريمة",
+    "open": "قد يترك الضغط بإصبع حفرةً ضحلة. ما إن تدخل الحجارة وحامل الكعك في النصف السفلي حتى يذوبا معاً في كتلة كريمية مطفأة اللمعان.",
+    "points": [
+      {
+        "title": "خيوط البالونات تنبت من الأرض",
+        "text": "في صورة البالونات، تتحول الخطوط الرفيعة إلى أعمدة كريمية تمتد من الأرض إلى أعلى. وتصعد خيوط الكريمة من المنحدر حاملةً باقة البالونات الوردية والصفراء ذات الوجوه المبتسمة. تضيق الأعمدة عند القاعدة، فتبدو البالونات المستديرة في الأعلى والخرزات الكريمية الصغيرة إلى جانبها خفيفةً ولا تتناثر.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "لمسة زرقاء من كومة الحجارة الداكنة",
+        "text": "تتحول الحصى التي تملأ الصورة إلى كومة صغيرة من كتل لينة، بحواف مستديرة ناعمة وسطح مطفأ. يُمزج الأزرق الداكن المائل إلى الأخضر في الحجارة بالأبيض الكريمي، فتُلوَّن الكومة والكلمات بأزرق ضبابي؛ فيبرز هذا اللون البارد الحجارة البيضاء، ويجعل الكومة والكلمات تبدوان جزءاً من تكوين واحد.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "لا تُرتّب الأشياء باستقامة تامة على السطح. اكتب أن قواعدها تذوب قليلاً، كأنها تنبت من منحدر بلون الحليب. ثم أضف طلاءً سميكاً مطفأً وتعرجات دقيقة، وتجنّب اللمعان البلاستيكي. تنفع الفكرة أيضاً عند رسم ساعة منبّه قديمة: يتحول غلافها المعدني إلى شمع طري بلون الكريمة، وتذوب قاعدتها في المنحدر.",
+    "trick_prompt": "مساحة بيضاء كريمية بسيطة ومتموجة مع مساحة سلبية واسعة؛ يتحول العنصر الرئيسي إلى منحوتة لينة مطفأة اللمعان، تذوب قاعدته قليلاً وتنبت طبيعياً من الأرض، وسطحه مطليّ بطبقة سميكة ذات نتوءات وانخفاضات دقيقة؛ تُخفف الألوان الزاهية في الصورة بمزجها مع لون الحليب، وإضاءة ناعمة بلا لمعان بلاستيكي.",
+    "when": "تُستخدم عند تصوير أشياء صغيرة أو أشياء ساكنة متكررة تملأ الإطار: سلة فاكهة، أو باقة بالونات، أو كومة حجارة.",
+    "tagline": "يحوّل الصورة إلى منحوتة لينة بلون الكريمة، صغيرة جداً، تطفو في فضاء مفتوح بلون الكريمة.",
     "look": "يحتفظ العنصر بأهم ملامحه المميزة، لكن حدوده تلين وبنيته تُبسَّط وقد تُبالغ نِسبه، فيصير شيئاً حالماً مستديراً يكاد يذوب، بين منحوتة من الكريمة وصلصال طري وطلاء ذائب، كأنه نبت من الفضاء الكريمي نفسه. سطحه ناعم مطفأ كثيف كطلاء مخفوق، فيه تراكم لطيف ونتوءات صغيرة، لكنه ليس طعاماً حقيقياً ولا لعبة بلاستيكية. الخلفية مجموعة بسيطة من المسطّحات الهندسية بلون الكريم مع فراغ كثير؛ والعنصر صغير جداً في الوسط أو مُزاح قليلاً، تحته ظلّ ناعم وإحساس خفيف بالطفو. تتحول أشد ألوان الصورة إشراقاً إلى الكريمي والخوخي والأزرق الضبابي والنعناعي والأصفر الناعم والمرجاني والليلكي. ويرافقه سطر قصير بخط حديث رقيق متحفّظ.",
-    "traits": ["حلم الكريمة", "منحوتة ناعمة", "عنصر صغير جداً", "فضاء بلون الكريم", "خيال لمسي", "باستيل ناعم"],
+    "traits": ["عالم حُلْمي كريمي", "منحوتة لينة", "عنصر رئيسي بالغ الصغر", "فضاء بلون الكريمة", "خيال لمسي", "ألوان باستيلية ناعمة"],
     "good": [
       "عنصر واحد بحدود بسيطة يسهل تمييزها: جرو، بيت صغير، شجرة، حذاء",
       "أشياء مستديرة يليق بها التليين: غيمة، فقمة، فنجان شاي، خوخة",
